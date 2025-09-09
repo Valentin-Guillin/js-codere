@@ -1,0 +1,35 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; 
+}
+
+.logo img {
+  width: 40px;  
+  height: auto;
+}
+
+nav h1 {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  margin: 0 1rem;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #000;
+}
